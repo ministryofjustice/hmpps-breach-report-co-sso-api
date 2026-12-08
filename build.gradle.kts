@@ -1,7 +1,7 @@
 import jdk.jfr.internal.JVM.exclude
 
 plugins {
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.3"
   kotlin("plugin.spring") version "2.5.0"
   kotlin("plugin.jpa") version "2.5.0"
   id("org.flywaydb.flyway") version "13.13.0"
